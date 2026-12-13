@@ -51,6 +51,8 @@ jobs:
             senbuzy/package-lock.json
             portfolio-console/package-lock.json
             guillaumecolombel/package-lock.json
+            human-md/package-lock.json
+            nycpooch/package-lock.json
 
       # Installs, builds all seven apps, assembles _site/, and runs verify-site.
       # A failure here fails the pull request.
