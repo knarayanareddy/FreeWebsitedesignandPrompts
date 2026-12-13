@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens extracted from nycpooch.com source */
+:root {
+  --nyc-bg: #0a0a0a;
+  --nyc-surface: rgba(17, 16, 15, 0.35);
+  --nyc-surface-blur: blur(20px);
+  --nyc-text: #ffffff;
+  --nyc-text-muted: rgba(255, 255, 255, 0.8);
+  --nyc-accent: #f97316;
+  --ease-hero: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Scroll reveal (IntersectionObserver adds .is-visible) */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s var(--ease-reveal), transform 0.8s var(--ease-reveal);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Reduced motion guard */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}
