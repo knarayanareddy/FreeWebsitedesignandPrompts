@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0a0a"/><stop offset="1" stop-color="#f97316" stop-opacity=".28"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity=".16">
+    <rect x="160" y="520" width="46" height="300"/><rect x="250" y="420" width="46" height="400"/>
+    <rect x="340" y="560" width="46" height="260"/><rect x="430" y="360" width="46" height="460"/>
+    <rect x="520" y="480" width="46" height="340"/><rect x="610" y="300" width="46" height="520"/>
+    <rect x="700" y="440" width="46" height="380"/><rect x="790" y="380" width="46" height="440"/>
+    <rect x="880" y="540" width="46" height="280"/><rect x="970" y="460" width="46" height="360"/>
+    <rect x="1060" y="340" width="46" height="480"/><rect x="1150" y="500" width="46" height="320"/>
+    <rect x="1240" y="580" width="46" height="240"/>
+  </g>
+  <g fill="#f97316">
+    <circle cx="1180" cy="250" r="34"/>
+    <ellipse cx="1240" cy="285" rx="52" ry="40"/>
+  </g>
+  <g fill="#f97316" opacity=".85">
+    <ellipse cx="560" cy="330" rx="150" ry="95"/>
+    <circle cx="680" cy="270" r="72"/>
+    <ellipse cx="735" cy="310" rx="70" ry="48"/>
+  </g>
+  <text x="110" y="230" font-family="Arial, sans-serif" font-size="96" font-weight="bold" fill="#ffffff">Premium Dog Walking</text>
+  <text x="110" y="300" font-family="Arial, sans-serif" font-size="42" fill="#ffffff" opacity=".82">Vetted, insured walkers · Manhattan &amp; Brooklyn</text>
+  <rect x="110" y="360" width="560" height="92" rx="46" fill="#f97316"/>
+  <text x="390" y="418" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#ffffff">Book free meet &amp; greet</text>
+  <text x="110" y="830" font-family="Arial, sans-serif" font-size="34" fill="#ffffff" opacity=".55">Dog Walker NYC — nycpooch.com replication</text>
+</svg>

@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
 export default function HomePage() {
   useEffect(() => {
@@ -39,9 +40,9 @@ export default function HomePage() {
             </button>
           </div>
           <div className="el-4 mt-6 sm:mt-0">
-            <a href="/#meet-greet" className="ml-4 bg-white/20 text-white px-4 py-2 rounded-full text-sm hover:bg-white/30 transition-all focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2">
+            <Link to="/pricing" className="ml-4 bg-white/20 text-white px-4 py-2 rounded-full text-sm hover:bg-white/30 transition-all focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2">
               View rates
-            </a>
+            </Link>
           </div>
         </div>
       </div>

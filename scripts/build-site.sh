@@ -43,6 +43,7 @@ apps=(
   "portfolio-console:portfolio-console"
   "guillaumecolombel:guillaumecolombel"
   "human-md:human-md"
+  "nycpooch:nycpooch"
 )
 # published-slug : source-folder   (already static, copied verbatim)
 statics=(
