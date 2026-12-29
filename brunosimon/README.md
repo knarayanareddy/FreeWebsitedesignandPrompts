@@ -46,7 +46,7 @@ Visitors pilot an authentic stylized RC toy buggy across a warm, pastel-shaded i
 
 ```bash
 # Navigate to the brunosimon directory
-cd WebsitedesignandPrompts/brunosimon
+cd FreeWebsitedesignandPrompts/brunosimon
 
 # Install dependencies (Three.js, Cannon, GSAP, Howler, Vite)
 npm install

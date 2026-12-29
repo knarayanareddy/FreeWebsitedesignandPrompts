@@ -32,7 +32,7 @@ The experience anchors a real-time, animated 3D clay character within an interac
 
 ```bash
 # Navigate to the senbuzy directory
-cd WebsitedesignandPrompts/senbuzy
+cd FreeWebsitedesignandPrompts/senbuzy
 
 # Install dependencies (React, Three.js, R3F, Framer Motion, Vite)
 npm install

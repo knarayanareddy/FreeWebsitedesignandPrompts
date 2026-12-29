@@ -4,7 +4,7 @@
 - **Project**: BBDO Germany Showcase Replication (`bbdo.bizarro.dev`)
 - **Author**: Autonomous Antigravity Agent
 - **Date**: October 10, 2026
-- **Workspace Location**: `/Users/brightech/.gemini/antigravity/scratch/WebsitedesignandPrompts/bbdo/`
+- **Workspace Location**: `/Users/brightech/.gemini/antigravity/scratch/FreeWebsitedesignandPrompts/bbdo/`
 - **Output Target**: Local Server (`:3008/bbdo/`) & GitHub Pages Showcase
 
 ---

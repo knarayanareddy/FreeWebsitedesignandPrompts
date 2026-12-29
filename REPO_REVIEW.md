@@ -17,7 +17,7 @@ pointing a coding assistant at the prompt. Everything is published as a live Git
 showcase behind a hand-written hub (`index.html`).
 
 ```
-WebsitedesignandPrompts/
+FreeWebsitedesignandPrompts/
 ├── index.html                  # 850-line showcase hub: cards, category filter, search, noscript note
 ├── README.md                   # catalogue table + local-dev + deploy docs
 ├── DEEP_DIVE.md / REVIEW_CHECKLIST.md / ASSETS.md / LICENSE / favicon.svg

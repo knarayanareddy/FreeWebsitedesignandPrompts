@@ -2,8 +2,8 @@
 
 An independently implemented **exhibition design study**, based on the archived GetLayers brief. This is a functional static frontend, not a production service or pixel-identical replica.
 
-- **Pages URL:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/laocoon/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/laocoon/) (available after the deployment workflow succeeds)
-- **Collection:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/)
+- **Pages URL:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/laocoon/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/laocoon/) (available after the deployment workflow succeeds)
+- **Collection:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/)
 - **Browser-readable methodology:** [methodology.html](./methodology.html)
 - **Source brief:** [../../12-LAOCOON-WEBGL-SCULPTURE.md](../../12-LAOCOON-WEBGL-SCULPTURE.md)
 - **Catalog brief:** [../../templates/45-laocoon.md](../../templates/45-laocoon.md)

@@ -6,8 +6,8 @@ from html import escape
 from catalog import SITES
 
 ROOT=Path(__file__).resolve().parents[1]
-BASE='https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai'
-REPO='https://github.com/knarayanareddy/WebsitedesignandPrompts'
+BASE='https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai'
+REPO='https://github.com/knarayanareddy/FreeWebsitedesignandPrompts'
 
 DIALOGS='''<dialog id="inquiry" aria-labelledby="inquiry-title"><button class="dialog-close" data-close aria-label="Close inquiry">×</button><div class="eyebrow">LOCAL DEMONSTRATION</div><h2 id="inquiry-title">Start a conversation</h2><p class="form-note">This is a design study. Nothing is sent, saved, booked, or purchased. Use sample details only.</p><form id="inquiry-form"><label for="name">Name</label><input id="name" name="name" required maxlength="80" autocomplete="off" placeholder="Sample name"><label for="email">Email</label><input id="email" name="email" type="email" required maxlength="160" autocomplete="off" placeholder="you@example.com"><label for="message">What are you exploring?</label><textarea id="message" name="message" rows="3" maxlength="1000" placeholder="Your sample brief"></textarea><button class="btn" type="submit">Complete local demo ↗</button></form><p id="inquiry-feedback" role="status" tabindex="-1"></p></dialog>
 <dialog id="case-dialog" aria-labelledby="case-title"><button class="dialog-close" data-close aria-label="Close case study">×</button><div class="eyebrow">FICTIONAL CASE STUDY</div><h2 id="case-title">Case study</h2><h3>The brief</h3><p id="case-brief"></p><h3>The approach</h3><p id="case-approach"></p><h3>The concept outcome</h3><p id="case-outcome"></p><p class="form-note">An original design exercise. No real client relationship or commercial outcome is claimed.</p></dialog><div class="toast" id="toast" role="status"></div>'''
@@ -124,7 +124,7 @@ Read [the detailed source brief](../../{prompt}) and [the catalog entry](../../t
 
 Create semantic `index.html`, a site-specific `theme.css`, and use the collection's local shared modules. Keep the HTML content available before JavaScript. Store authoring data in `tools/catalog.py`; regenerate with `python3 tools/build.py`. Avoid React, Next.js, a server API, import-map CDNs, and runtime font requests. Three.js is pinned at 0.165.0 and served locally.
 
-Use only relative local asset paths so the page runs both at `/getlayersai/sites/{slug}/` locally and under `/WebsitedesignandPrompts/getlayersai/sites/{slug}/` on Pages. A site is an independent address inside one project Pages deployment, not a new GitHub repository or domain.
+Use only relative local asset paths so the page runs both at `/getlayersai/sites/{slug}/` locally and under `/FreeWebsitedesignandPrompts/getlayersai/sites/{slug}/` on Pages. A site is an independent address inside one project Pages deployment, not a new GitHub repository or domain.
 
 ## 3. Design language
 

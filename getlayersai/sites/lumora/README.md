@@ -2,8 +2,8 @@
 
 An independently implemented **studio design study**, based on the archived GetLayers brief. This is a functional static frontend, not a production service or pixel-identical replica.
 
-- **Pages URL:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/lumora/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/lumora/) (available after the deployment workflow succeeds)
-- **Collection:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/)
+- **Pages URL:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/lumora/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/lumora/) (available after the deployment workflow succeeds)
+- **Collection:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/)
 - **Browser-readable methodology:** [methodology.html](./methodology.html)
 - **Source brief:** [../../11-LUMORA-DESIGN-ENGINEERING.md](../../11-LUMORA-DESIGN-ENGINEERING.md)
 - **Catalog brief:** [../../templates/44-lumora.md](../../templates/44-lumora.md)

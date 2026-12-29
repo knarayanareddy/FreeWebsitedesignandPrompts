@@ -5,15 +5,15 @@
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3 3D Transforms](https://img.shields.io/badge/CSS3-3D_Transforms-1572B6?style=flat&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-style)
 [![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-ES6+-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-success?style=flat)](https://github.com/knarayanareddy/WebsitedesignandPrompts)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-black?style=flat&logo=github)](https://knarayanareddy.github.io/WebsitedesignandPrompts/ethanvale/)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-success?style=flat)](https://github.com/knarayanareddy/FreeWebsitedesignandPrompts)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-black?style=flat&logo=github)](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/ethanvale/)
 
 ---
 
 ## 🌟 Live Demo
 
 Experience the live interactive 3D sphere on GitHub Pages:  
-👉 **[https://knarayanareddy.github.io/WebsitedesignandPrompts/ethanvale/](https://knarayanareddy.github.io/WebsitedesignandPrompts/ethanvale/)**
+👉 **[https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/ethanvale/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/ethanvale/)**
 
 ---
 
@@ -75,8 +75,8 @@ Because this template is engineered with **zero external dependencies and zero b
 
 ```bash
 # Clone the repository
-git clone https://github.com/knarayanareddy/WebsitedesignandPrompts.git
-cd WebsitedesignandPrompts/ethan-vale-archive
+git clone https://github.com/knarayanareddy/FreeWebsitedesignandPrompts.git
+cd FreeWebsitedesignandPrompts/ethan-vale-archive
 
 # Option A: Run using Python (pre-installed on macOS/Linux)
 python3 -m http.server 8080

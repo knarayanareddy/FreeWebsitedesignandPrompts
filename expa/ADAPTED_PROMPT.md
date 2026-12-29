@@ -66,7 +66,7 @@ Asset paths in `bundle.js` are dynamically resolved using `window.__EXPA_BASE__`
 ```javascript
 window.__EXPA_BASE__ = window.location.pathname.replace(/\/(about\/?)?$/, "") + "/";
 ```
-This guarantees flawless execution when served at root (`/`), subfolder (`/expa/`), or GitHub Pages (`/WebsitedesignandPrompts/expa/`).
+This guarantees flawless execution when served at root (`/`), subfolder (`/expa/`), or GitHub Pages (`/FreeWebsitedesignandPrompts/expa/`).
 
 #### Verification Metrics
 - **Console Errors**: 0 errors across all routes.

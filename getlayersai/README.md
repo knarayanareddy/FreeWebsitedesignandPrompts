@@ -6,7 +6,7 @@ This directory (`getlayersai/`) contains the complete collection of website buil
 
 ## Built collection — 13 featured sites
 
-**[Open the live gallery](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/)** ·
+**[Open the live gallery](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/)** ·
 [Local gallery](./index.html) · [Review](./REVIEW.md) · [Implementation](./IMPLEMENTATION.md) · [Validation](./VALIDATION.md)
 
 The featured deep-dive briefs have been implemented as independent, interactive static sites.

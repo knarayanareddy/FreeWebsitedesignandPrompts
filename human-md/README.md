@@ -12,7 +12,7 @@ A pixel-faithful, 1:1 value-for-value replication of [HUMAN.md](https://www.huma
 Built with **Vite 6.4 + TypeScript + Tailwind CSS 3.4 + Lenis smooth scrolling + GSAP timeline orchestration + custom animated SVG physics mechanisms**. Fully self-contained with all 1,263 visual cutouts, typography assets, and ambient textures preserved locally. GitHub Pages ready (`base: './'`).
 
 > **Live Original:** [https://www.human-md.ai/](https://www.human-md.ai/)  
-> **Repository Showcase:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/human-md/](https://knarayanareddy.github.io/WebsitedesignandPrompts/human-md/)
+> **Repository Showcase:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/human-md/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/human-md/)
 
 ---
 

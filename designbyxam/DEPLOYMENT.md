@@ -4,7 +4,7 @@ The follow-up request explicitly changes this folder from documentation-only to 
 
 ## Preview URL
 
-Target: https://knarayanareddy.github.io/WebsitedesignandPrompts/designbyxam/#about
+Target: https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/designbyxam/#about
 
 This is a static reference rendition, not the original author's domain or an independently authored portfolio. The original author is Samuel Idowu / designbyxam: https://samuelidowu.com/. The repository's MIT license does not grant ownership or redistribution rights to his photographs, artwork or original front end. Retain this provenance and resolve rights for further commercial reuse.
 
@@ -30,12 +30,12 @@ npm test
 npm run dev
 ```
 
-Default local URL: http://127.0.0.1:4174/WebsitedesignandPrompts/designbyxam/#about
+Default local URL: http://127.0.0.1:4174/FreeWebsitedesignandPrompts/designbyxam/#about
 
 To test the actual published site without starting a local server:
 
 ```bash
-PUBLIC_SITE_URL=https://knarayanareddy.github.io/WebsitedesignandPrompts/designbyxam/ npm test
+PUBLIC_SITE_URL=https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/designbyxam/ npm test
 ```
 
 The dedicated static server rejects HTTP writes and supports MP4 byte ranges. Pages likewise hosts static files, not the original editing backend. External Google Fonts and Vimeo dependencies remain original external integrations. Automated checks do not activate contact links or send messages.

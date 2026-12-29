@@ -6,7 +6,7 @@ A production-grade implementation of **The Portfolio Console** for Debbie, built
 
 - **Visual Style:** Interactive retro-futurism with skeuomorphic mechanical keycaps and an authentic computer-terminal display.
 - **Technology Stack:** React 18.3 + TypeScript + Vite 5.4 + Tailwind CSS 3.4 + Lucide Icons + Web Audio API.
-- **Repository Location:** `WebsitedesignandPrompts/portfolio-console/`
+- **Repository Location:** `FreeWebsitedesignandPrompts/portfolio-console/`
 - **Output Bundle:** Audit-clean production bundle in `dist/` with relative asset links (`base: './'`).
 
 ---

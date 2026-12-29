@@ -8,14 +8,14 @@
 [![GSAP](https://img.shields.io/badge/GSAP-3.12.5-88CE02?style=flat&logo=greensock&logoColor=black)](https://greensock.com/gsap/)
 [![Lenis](https://img.shields.io/badge/Lenis-1.1.18-black?style=flat)](https://github.com/darkroomengineering/lenis)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-black?style=flat&logo=github)](https://knarayanareddy.github.io/WebsitedesignandPrompts/portfolio/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-black?style=flat&logo=github)](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/portfolio/)
 
 ---
 
 ## 🌟 Live Demo
 
 Experience the live interactive portfolio on GitHub Pages:  
-👉 **[https://knarayanareddy.github.io/WebsitedesignandPrompts/portfolio/](https://knarayanareddy.github.io/WebsitedesignandPrompts/portfolio/)**
+👉 **[https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/portfolio/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/portfolio/)**
 
 ---
 

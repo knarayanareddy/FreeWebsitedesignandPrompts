@@ -4,7 +4,7 @@
 > **Folder:** `portfolio/`  
 > **Target Audience:** Creative Developers, Design Engineers, Technical Founders, High-End Studios  
 > **Primary Tech Stack:** React 18.3.1, TypeScript 5.6.3, Vite 6.4.3, Tailwind CSS 3.4.17, GSAP 3.12.5 (ScrollTrigger), Lenis 1.1.18, Framer Motion 11.15.0, HLS.js 1.5.17  
-> **Deployment Target:** GitHub Pages (`/WebsitedesignandPrompts/portfolio/`)
+> **Deployment Target:** GitHub Pages (`/FreeWebsitedesignandPrompts/portfolio/`)
 
 ---
 
@@ -80,7 +80,7 @@ Instead of loading massive 50MB MP4 files, video is served via HTTP Live Streami
 ---
 
 ### 5. Production Chunking & GitHub Pages Subpath Compatibility
-In `vite.config.ts`, `base: './'` ensures all bundle assets use relative pathing for subfolder deployments (`/WebsitedesignandPrompts/portfolio/`).
+In `vite.config.ts`, `base: './'` ensures all bundle assets use relative pathing for subfolder deployments (`/FreeWebsitedesignandPrompts/portfolio/`).
 The vendor bundle is partitioned into granular cacheable chunks:
 ```typescript
 build: {

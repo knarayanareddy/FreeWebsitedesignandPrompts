@@ -69,7 +69,7 @@ The production bundle references media via relative paths:
 - `./poster.webp`
 - `./bizarro.webp`
 
-This allows instant deployment into any subpath or static web server (such as GitHub Pages at `knarayanareddy.github.io/WebsitedesignandPrompts/bizarro/`) without any build-step asset prefix rewrites.
+This allows instant deployment into any subpath or static web server (such as GitHub Pages at `knarayanareddy.github.io/FreeWebsitedesignandPrompts/bizarro/`) without any build-step asset prefix rewrites.
 
 #### Verification Metrics
 - **Console Errors**: 0 errors.

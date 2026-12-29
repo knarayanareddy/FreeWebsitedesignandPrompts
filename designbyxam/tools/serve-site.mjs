@@ -4,7 +4,7 @@ import { createReadStream } from 'node:fs';
 import { resolve, extname, sep } from 'node:path';
 const root=resolve(import.meta.dirname,'..',process.env.SERVE_DIST==='1'?'dist':'site');
 const port=Number(process.env.PORT||4174);
-const mount='/WebsitedesignandPrompts/designbyxam/';
+const mount='/FreeWebsitedesignandPrompts/designbyxam/';
 const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.json':'application/json; charset=utf-8','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.woff2':'font/woff2','.woff':'font/woff','.mp4':'video/mp4','.ico':'image/x-icon'};
 const server=http.createServer(async(req,res)=>{
  try{

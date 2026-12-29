@@ -5,7 +5,7 @@ import { Copy, Kicker } from './lib/ui'
 import { useInView } from './lib/engine'
 
 const EM = '#10b981'
-const REPO = 'https://github.com/knarayanareddy/WebsitedesignandPrompts'
+const REPO = 'https://github.com/knarayanareddy/FreeWebsitedesignandPrompts'
 const go = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
 
 /* ------------------------------------------------------------------ nav */
@@ -324,7 +324,7 @@ function Method() {
           ))}
         </ol>
         <div className="mt-20 flex flex-col items-start justify-between gap-8 border-t border-white/10 pt-10 md:flex-row md:items-center">
-          <p className="max-w-lg text-sm leading-relaxed text-white/50">Every site in this Atlas ships its own prompt spec — open any one and press <span className="font-mono text-white/80">Prompt</span> in the top bar. Original templates, media licences and build logs: <a className="underline underline-offset-4 hover:text-white" href={REPO} target="_blank" rel="noreferrer">knarayanareddy/WebsitedesignandPrompts</a>.</p>
+          <p className="max-w-lg text-sm leading-relaxed text-white/50">Every site in this Atlas ships its own prompt spec — open any one and press <span className="font-mono text-white/80">Prompt</span> in the top bar. Original templates, media licences and build logs: <a className="underline underline-offset-4 hover:text-white" href={REPO} target="_blank" rel="noreferrer">knarayanareddy/FreeWebsitedesignandPrompts</a>.</p>
           <a href={`#/d/${DOMAINS[0].slug}`} className="rounded-full bg-white px-8 py-3.5 text-sm font-semibold text-black transition-transform hover:scale-[1.03]">Start with Measured →</a>
         </div>
       </div>

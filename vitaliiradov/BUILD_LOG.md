@@ -4,8 +4,8 @@
 - **Project**: Vitalii Radov Portfolio Replication (`https://www.vitaliiradov.com/`)
 - **Author**: Autonomous Antigravity Agent
 - **Date**: October 10, 2026
-- **Workspace Location**: `/Users/brightech/.gemini/antigravity/scratch/WebsitedesignandPrompts/vitaliiradov/`
-- **Output Target**: Local Server (`:3008/vitaliiradov/`) & GitHub Pages Showcase (`knarayanareddy.github.io/WebsitedesignandPrompts/vitaliiradov/`)
+- **Workspace Location**: `/Users/brightech/.gemini/antigravity/scratch/FreeWebsitedesignandPrompts/vitaliiradov/`
+- **Output Target**: Local Server (`:3008/vitaliiradov/`) & GitHub Pages Showcase (`knarayanareddy.github.io/FreeWebsitedesignandPrompts/vitaliiradov/`)
 
 ---
 
@@ -23,7 +23,7 @@
 
 #### Step 2: Code Harmonization & Offline Isolation
 - **URL Rewriting**: Rewrote all remote URLs across `index.html` and 18 JS modules to relative local paths (`./images/...`, `./fonts/...`, `./js/...`, etc.).
-- **Subpath Route Matching**: Patched route resolution in `js/script_main.yPS13udI.mjs` to strip subfolder prefixes (`/vitaliiradov/` or `/WebsitedesignandPrompts/vitaliiradov/`), ensuring flawless route hydration.
+- **Subpath Route Matching**: Patched route resolution in `js/script_main.yPS13udI.mjs` to strip subfolder prefixes (`/vitaliiradov/` or `/FreeWebsitedesignandPrompts/vitaliiradov/`), ensuring flawless route hydration.
 - **Weather & Geocoding Localization**: Saved static response payloads to `data/weather.json` and `data/geocode.json` and patched `shared-lib.BY1TKui3.mjs` to load from local endpoints.
 - **EditorBar & Telemetry Removal**: Disabled external Framer editor telemetry and editorbar imports, guaranteeing 100% network isolation.
 
