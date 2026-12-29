@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "4.10.2",
-    "@fontsource/cormorant-garamond": "5.2.5",
+    "@fontsource/cormorant-garamond": "6.0.0",
     "@fontsource/geist": "5.2.6",
     "@fontsource/syne": "5.2.6",
     "@sparticuz/chromium": "138.0.2",
