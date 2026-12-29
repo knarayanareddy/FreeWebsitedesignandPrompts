@@ -10,6 +10,6 @@
     "check:docs": "python3 tools/test_tools.py && python3 tools/validate_docs.py"
   },
   "devDependencies": {
-    "@playwright/test": "1.64.0"
+    "@playwright/test": "1.66.1"
   }
 }
