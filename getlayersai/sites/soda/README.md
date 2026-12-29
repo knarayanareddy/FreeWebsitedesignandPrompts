@@ -2,8 +2,8 @@
 
 An independently implemented **product design study**, based on the archived GetLayers brief. This is a functional static frontend, not a production service or pixel-identical replica.
 
-- **Pages URL:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/soda/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/soda/) (available after the deployment workflow succeeds)
-- **Collection:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/)
+- **Pages URL:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/soda/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/soda/) (available after the deployment workflow succeeds)
+- **Collection:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/)
 - **Browser-readable methodology:** [methodology.html](./methodology.html)
 - **Source brief:** [../../03-SODA-3D-INTERACTIVE-HERO.md](../../03-SODA-3D-INTERACTIVE-HERO.md)
 - **Catalog brief:** [../../templates/42-soda.md](../../templates/42-soda.md)

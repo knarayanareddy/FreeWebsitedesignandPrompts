@@ -2,8 +2,8 @@
 
 An independently implemented **portfolio design study**, based on the archived GetLayers brief. This is a functional static frontend, not a production service or pixel-identical replica.
 
-- **Pages URL:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/creative-director/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/creative-director/) (available after the deployment workflow succeeds)
-- **Collection:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/)
+- **Pages URL:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/creative-director/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/creative-director/) (available after the deployment workflow succeeds)
+- **Collection:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/)
 - **Browser-readable methodology:** [methodology.html](./methodology.html)
 - **Source brief:** [../../07-CREATIVE-DIRECTOR-PORTFOLIO.md](../../07-CREATIVE-DIRECTOR-PORTFOLIO.md)
 - **Catalog brief:** [../../templates/04-creative-director.md](../../templates/04-creative-director.md)

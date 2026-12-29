@@ -12,7 +12,7 @@ REA reverse-engineering analysis in this folder as a customisable developer port
 you list changes the stone's minerals, the landscape biome and the title drum. GitHub Pages ready
 (`base: './'`).
 
-> **Live Demo:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/guillaumecolombel/](https://knarayanareddy.github.io/WebsitedesignandPrompts/guillaumecolombel/)
+> **Live Demo:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/guillaumecolombel/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/guillaumecolombel/)
 
 > The brand/bio/awards copy is fictional placeholder content ("Aurèle Vasseur"). Replace it with your
 > own in `index.html` and your projects in `src/data/projects.ts`.

@@ -2,7 +2,7 @@
 
 > **Adapted Implementation & Prompt Specification**  
 > **Source Inspiration**: [GetLayers AI — Kumo](https://www.getlayers.ai/templates?layer=kumo)  
-> **Live GitHub Pages URL**: [https://knarayanareddy.github.io/WebsitedesignandPrompts/kumo/](https://knarayanareddy.github.io/WebsitedesignandPrompts/kumo/)
+> **Live GitHub Pages URL**: [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/kumo/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/kumo/)
 
 ---
 

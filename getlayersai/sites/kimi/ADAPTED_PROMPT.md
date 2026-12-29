@@ -8,7 +8,7 @@ Read [the detailed source brief](../../02-KIMI-F1-RACING-SYSTEMS.md) and [the ca
 
 Create semantic `index.html`, a site-specific `theme.css`, and use the collection's local shared modules. Keep the HTML content available before JavaScript. Store authoring data in `tools/catalog.py`; regenerate with `python3 tools/build.py`. Avoid React, Next.js, a server API, import-map CDNs, and runtime font requests. Three.js is pinned at 0.165.0 and served locally.
 
-Use only relative local asset paths so the page runs both at `/getlayersai/sites/kimi/` locally and under `/WebsitedesignandPrompts/getlayersai/sites/kimi/` on Pages. A site is an independent address inside one project Pages deployment, not a new GitHub repository or domain.
+Use only relative local asset paths so the page runs both at `/getlayersai/sites/kimi/` locally and under `/FreeWebsitedesignandPrompts/getlayersai/sites/kimi/` on Pages. A site is an independent address inside one project Pages deployment, not a new GitHub repository or domain.
 
 ## 3. Design language
 

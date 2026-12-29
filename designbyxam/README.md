@@ -4,7 +4,7 @@ A detailed, evidence-backed guide to creating a portfolio in the visual and inte
 
 Reference video: [the supplied X post](https://x.com/designbyxam/status/2107519830521720984/video/1). Documentation structure follows this repository's [Apogee kit](../apogee/README.md): an adapted build prompt, an implementation/build record, and a navigable overview, expanded here into a full process and validation manual.
 
-> **Now includes the requested live rendition:** [GitHub Pages demo](https://knarayanareddy.github.io/WebsitedesignandPrompts/designbyxam/#about). The deployable original front end is in [`site/`](site/), alongside this exhaustive process/prompt kit. See [DEPLOYMENT.md](DEPLOYMENT.md) for hosting, verification and provenance. Original work remains Samuel Idowu's; the repository license does not grant third-party asset rights.
+> **Now includes the requested live rendition:** [GitHub Pages demo](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/designbyxam/#about). The deployable original front end is in [`site/`](site/), alongside this exhaustive process/prompt kit. See [DEPLOYMENT.md](DEPLOYMENT.md) for hosting, verification and provenance. Original work remains Samuel Idowu's; the repository license does not grant third-party asset rights.
 
 ## Run the rendition
 
@@ -15,7 +15,7 @@ npm test
 npm run dev
 ```
 
-Local preview mirrors the Pages subpath: `http://127.0.0.1:4174/WebsitedesignandPrompts/designbyxam/#about`. If Chromium is absent, run `npx --no-install playwright install chromium` after dependency installation. The shared repository deploy script publishes only `site/`, not the documentation or test/dependency files.
+Local preview mirrors the Pages subpath: `http://127.0.0.1:4174/FreeWebsitedesignandPrompts/designbyxam/#about`. If Chromium is absent, run `npx --no-install playwright install chromium` after dependency installation. The shared repository deploy script publishes only `site/`, not the documentation or test/dependency files.
 
 ## Read in this order
 

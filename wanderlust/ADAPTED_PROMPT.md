@@ -2,7 +2,7 @@
 
 > **Adapted Implementation & Prompt Specification**  
 > **Source Inspiration**: [GetLayers AI — Wanderlust](https://www.getlayers.ai/templates?layer=wanderlust)  
-> **Live GitHub Pages URL**: [https://knarayanareddy.github.io/WebsitedesignandPrompts/wanderlust/](https://knarayanareddy.github.io/WebsitedesignandPrompts/wanderlust/)
+> **Live GitHub Pages URL**: [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/wanderlust/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/wanderlust/)
 
 ---
 

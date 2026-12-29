@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import { readFile, readdir, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 const hash=b=>createHash('sha256').update(b).digest('hex');
-const BASE=process.env.PUBLIC_SITE_URL||'http://127.0.0.1:4174/WebsitedesignandPrompts/designbyxam/';
+const BASE=process.env.PUBLIC_SITE_URL||'http://127.0.0.1:4174/FreeWebsitedesignandPrompts/designbyxam/';
 test.use({reducedMotion:'reduce'});
 async function ready(page,route='about'){
  await page.goto('./#'+route);await page.waitForFunction(()=>document.querySelector('[data-ek="ab-p1"]')?.textContent.startsWith("I've always"));await page.evaluate(()=>document.fonts.ready);await page.waitForFunction(()=>!document.documentElement.classList.contains('ep'));

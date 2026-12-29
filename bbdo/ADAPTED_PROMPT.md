@@ -82,6 +82,6 @@ All assets are 100% localized and self-contained within `./assets/`:
 
 ### 3. Implementation Verification & Compatibility
 
-- **Host Target**: Static web servers, GitHub Pages (`knarayanareddy.github.io/WebsitedesignandPrompts/bbdo/`).
+- **Host Target**: Static web servers, GitHub Pages (`knarayanareddy.github.io/FreeWebsitedesignandPrompts/bbdo/`).
 - **Network Resilience**: 0 external hotlinked dependencies; 0 404 network errors; inlined SVG symbols prevent browser CORS/file-protocol blocks.
 - **Cross-Device Support**: Desktop, tablet, and mobile responsive typography and touch event handlers.

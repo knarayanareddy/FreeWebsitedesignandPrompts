@@ -2,8 +2,8 @@
 
 An independently implemented **finance design study**, based on the archived GetLayers brief. This is a functional static frontend, not a production service or pixel-identical replica.
 
-- **Pages URL:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/stride/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/stride/) (available after the deployment workflow succeeds)
-- **Collection:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/)
+- **Pages URL:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/stride/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/stride/) (available after the deployment workflow succeeds)
+- **Collection:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/)
 - **Browser-readable methodology:** [methodology.html](./methodology.html)
 - **Source brief:** [../../05-STRIDE-FINTECH-MOMENTUM.md](../../05-STRIDE-FINTECH-MOMENTUM.md)
 - **Catalog brief:** [../../templates/02-stride.md](../../templates/02-stride.md)

@@ -1,12 +1,12 @@
 # Measured — Multi-Surface Scroll Experience
 
-> **Live Demo:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/measured/](https://knarayanareddy.github.io/WebsitedesignandPrompts/measured/)
+> **Live Demo:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/measured/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/measured/)
 
 [![React](https://img.shields.io/badge/React-19.1-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-7.0-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Tailwind](https://img.shields.io/badge/Tailwind-4.1-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![GitHub Pages](https://img.shields.io/badge/deploy-GitHub%20Pages-121013?logo=github)](https://knarayanareddy.github.io/WebsitedesignandPrompts/measured/)
+[![GitHub Pages](https://img.shields.io/badge/deploy-GitHub%20Pages-121013?logo=github)](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/measured/)
 
 A full-screen, 5-surface immersive landing page for **Measured**, a luxury health & wellness
 wearable. Dark luxury aesthetic, parallax grid, liquid-glass UI, and a cursor/touch-following

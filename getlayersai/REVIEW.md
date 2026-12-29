@@ -16,7 +16,7 @@ The existing `apogee` folder supplies the documentation convention: `README.md` 
 - `getlayersai/README.md`, catalog inventory, standalone briefs, and all 13 deep-dive prompt documents (02–14).
 - `apogee/README.md`, `ADAPTED_PROMPT.md`, `BUILD_LOG.md`, folder structure, and build configuration pattern.
 - `.github/workflows/deploy.yml`, `scripts/build-site.sh`, `scripts/verify-site.mjs`, media checker conventions, and `.gitignore`.
-- GitHub Pages API configuration and recent workflow results: Pages uses the **`gh-pages` branch**, generated from `main`, under `https://knarayanareddy.github.io/WebsitedesignandPrompts/`.
+- GitHub Pages API configuration and recent workflow results: Pages uses the **`gh-pages` branch**, generated from `main`, under `https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/`.
 
 This is an integration-focused review, **not** a line-by-line security audit of every pre-existing application. Actual new-site tests and full build outcomes are recorded separately in [VALIDATION.md](./VALIDATION.md).
 

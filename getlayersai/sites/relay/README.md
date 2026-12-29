@@ -2,8 +2,8 @@
 
 An independently implemented **automation design study**, based on the archived GetLayers brief. This is a functional static frontend, not a production service or pixel-identical replica.
 
-- **Pages URL:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/relay/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/relay/) (available after the deployment workflow succeeds)
-- **Collection:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/)
+- **Pages URL:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/relay/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/relay/) (available after the deployment workflow succeeds)
+- **Collection:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/)
 - **Browser-readable methodology:** [methodology.html](./methodology.html)
 - **Source brief:** [../../10-RELAY-WORKFLOW-AUTOMATION.md](../../10-RELAY-WORKFLOW-AUTOMATION.md)
 - **Catalog brief:** [../../templates/07-relay.md](../../templates/07-relay.md)

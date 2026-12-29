@@ -4,8 +4,8 @@
 - **Project**: Luis Bizarro Projects Archive Replication (`projects.bizar.ro`)
 - **Author**: Autonomous Antigravity Agent
 - **Date**: October 10, 2026
-- **Workspace Location**: `/Users/brightech/.gemini/antigravity/scratch/WebsitedesignandPrompts/bizarro/`
-- **Output Target**: Local Server (`:3008/bizarro/`) & GitHub Pages Showcase (`knarayanareddy.github.io/WebsitedesignandPrompts/bizarro/`)
+- **Workspace Location**: `/Users/brightech/.gemini/antigravity/scratch/FreeWebsitedesignandPrompts/bizarro/`
+- **Output Target**: Local Server (`:3008/bizarro/`) & GitHub Pages Showcase (`knarayanareddy.github.io/FreeWebsitedesignandPrompts/bizarro/`)
 
 ---
 

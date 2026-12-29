@@ -2,8 +2,8 @@
 
 An independently implemented **developer design study**, based on the archived GetLayers brief. This is a functional static frontend, not a production service or pixel-identical replica.
 
-- **Pages URL:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/clarix/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/sites/clarix/) (available after the deployment workflow succeeds)
-- **Collection:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/WebsitedesignandPrompts/getlayersai/)
+- **Pages URL:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/clarix/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/sites/clarix/) (available after the deployment workflow succeeds)
+- **Collection:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/getlayersai/)
 - **Browser-readable methodology:** [methodology.html](./methodology.html)
 - **Source brief:** [../../09-CLARIX-HOLOGRAPHIC-ASCII.md](../../09-CLARIX-HOLOGRAPHIC-ASCII.md)
 - **Catalog brief:** [../../templates/06-clarix.md](../../templates/06-clarix.md)

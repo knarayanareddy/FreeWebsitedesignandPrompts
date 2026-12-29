@@ -13,7 +13,7 @@ glassmorphic revenue chart, precise `cubic-bezier(0.16, 1, 0.3, 1)` entrance tim
 visibility-toggled mobile menu); the sections below extend that design language into a full
 product story. GitHub Pages ready (`base: './'`).
 
-> **Live Demo:** [https://knarayanareddy.github.io/WebsitedesignandPrompts/apogee/](https://knarayanareddy.github.io/WebsitedesignandPrompts/apogee/)
+> **Live Demo:** [https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/apogee/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/apogee/)
 
 ---
 

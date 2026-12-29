@@ -5,7 +5,7 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   // relative asset base so the built site works from a GitHub Pages subpath
-  // (e.g. https://<user>.github.io/WebsitedesignandPrompts/measured/)
+  // (e.g. https://<user>.github.io/FreeWebsitedesignandPrompts/measured/)
   base: './',
   server: {
     host: true,

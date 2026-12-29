@@ -7,14 +7,14 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4.15-06B6D4?style=flat&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-12.4.0-black?style=flat&logo=framer&logoColor=white)](https://www.framer.com/motion/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-black?style=flat&logo=github)](https://knarayanareddy.github.io/WebsitedesignandPrompts/synapsex/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-black?style=flat&logo=github)](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/synapsex/)
 
 ---
 
 ## 🌟 Live Demo
 
 Experience the live interactive neural interface on GitHub Pages:  
-👉 **[https://knarayanareddy.github.io/WebsitedesignandPrompts/synapsex/](https://knarayanareddy.github.io/WebsitedesignandPrompts/synapsex/)**
+👉 **[https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/synapsex/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/synapsex/)**
 
 ---
 
@@ -97,8 +97,8 @@ To run this template locally:
 
 ```bash
 # Clone the repository
-git clone https://github.com/knarayanareddy/WebsitedesignandPrompts.git
-cd WebsitedesignandPrompts/synapsex
+git clone https://github.com/knarayanareddy/FreeWebsitedesignandPrompts.git
+cd FreeWebsitedesignandPrompts/synapsex
 
 # Install dependencies
 npm install

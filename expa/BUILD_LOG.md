@@ -4,8 +4,8 @@
 - **Project**: Expa Replication (`https://www.expa.com`)
 - **Author**: Autonomous Antigravity Agent
 - **Date**: October 10, 2026
-- **Workspace Location**: `/Users/brightech/.gemini/antigravity/scratch/WebsitedesignandPrompts/expa/`
-- **Output Target**: Local Server (`:3008/expa/`) & GitHub Pages Showcase (`knarayanareddy.github.io/WebsitedesignandPrompts/expa/`)
+- **Workspace Location**: `/Users/brightech/.gemini/antigravity/scratch/FreeWebsitedesignandPrompts/expa/`
+- **Output Target**: Local Server (`:3008/expa/`) & GitHub Pages Showcase (`knarayanareddy.github.io/FreeWebsitedesignandPrompts/expa/`)
 
 ---
 
@@ -38,7 +38,7 @@
   - Rewrote hardcoded `/fonts/universal-sans-expa-display-530.woff` and `/canvas/expa.png` in `bundle.js` to dynamically prefix `(window.__EXPA_BASE__ || "./")`.
   - Localized vector sprite sheet loader to `(window.__EXPA_BASE__ || "./") + "bundle.svg"`.
 - **Subpath Route Detection**:
-  - The original application bundle matched strict root routes `route = window.location.pathname === "/" ? "home" : ...`. Under subpaths (`/expa/` or `/WebsitedesignandPrompts/expa/`), the router failed to match.
+  - The original application bundle matched strict root routes `route = window.location.pathname === "/" ? "home" : ...`. Under subpaths (`/expa/` or `/FreeWebsitedesignandPrompts/expa/`), the router failed to match.
   - Injected `window.__EXPA_BASE__` in `<head>` of both `index.html` and `about/index.html`.
   - Normalized router pathname resolution and route change requests to cleanly strip the hosting base prefix.
 - **PJAX Asset Normalization**:

@@ -8,7 +8,7 @@ Read [the detailed source brief](../../07-CREATIVE-DIRECTOR-PORTFOLIO.md) and [t
 
 Create semantic `index.html`, a site-specific `theme.css`, and use the collection's local shared modules. Keep the HTML content available before JavaScript. Store authoring data in `tools/catalog.py`; regenerate with `python3 tools/build.py`. Avoid React, Next.js, a server API, import-map CDNs, and runtime font requests. Three.js is pinned at 0.165.0 and served locally.
 
-Use only relative local asset paths so the page runs both at `/getlayersai/sites/creative-director/` locally and under `/WebsitedesignandPrompts/getlayersai/sites/creative-director/` on Pages. A site is an independent address inside one project Pages deployment, not a new GitHub repository or domain.
+Use only relative local asset paths so the page runs both at `/getlayersai/sites/creative-director/` locally and under `/FreeWebsitedesignandPrompts/getlayersai/sites/creative-director/` on Pages. A site is an independent address inside one project Pages deployment, not a new GitHub repository or domain.
 
 ## 3. Design language
 

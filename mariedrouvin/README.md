@@ -5,7 +5,7 @@
 [![HTML5](https://img.shields.io/badge/HTML5-Semantic-E34F26?style=flat&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-OKLCH_Masonry-1572B6?style=flat&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla_ES6-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-black?style=flat&logo=github)](https://knarayanareddy.github.io/WebsitedesignandPrompts/mariedrouvin/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-black?style=flat&logo=github)](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/mariedrouvin/)
 [![Prompt Spec](https://img.shields.io/badge/Prompt_Spec-ADAPTED__PROMPT.md-purple?style=flat)](./ADAPTED_PROMPT.md)
 
 ---
@@ -13,7 +13,7 @@
 ## 🌟 Live Demo
 
 Experience the live interactive portfolio on GitHub Pages:  
-👉 **[https://knarayanareddy.github.io/WebsitedesignandPrompts/mariedrouvin/](https://knarayanareddy.github.io/WebsitedesignandPrompts/mariedrouvin/)**
+👉 **[https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/mariedrouvin/](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/mariedrouvin/)**
 
 ---
 
@@ -90,4 +90,4 @@ Open your browser at `http://localhost:8080`.
 ## 📄 License & Attribution
 
 - Original design & content by [Marie Drouvin](https://portfolio.mariedrouvin.com/).
-- Replicated and documented autonomously by Antigravity for educational and archival curation under the [MIT License](https://github.com/knarayanareddy/WebsitedesignandPrompts/blob/main/LICENSE).
+- Replicated and documented autonomously by Antigravity for educational and archival curation under the [MIT License](https://github.com/knarayanareddy/FreeWebsitedesignandPrompts/blob/main/LICENSE).

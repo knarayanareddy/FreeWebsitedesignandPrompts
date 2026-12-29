@@ -2,13 +2,13 @@
 
 ## 1. Executive Summary & Deliverables
 
-A production-ready, standalone replication of **Marie Drouvin's Portfolio** (`https://portfolio.mariedrouvin.com/`), built for the [WebsitedesignandPrompts](https://github.com/knarayanareddy/WebsitedesignandPrompts) open curation showcase.
+A production-ready, standalone replication of **Marie Drouvin's Portfolio** (`https://portfolio.mariedrouvin.com/`), built for the [FreeWebsitedesignandPrompts](https://github.com/knarayanareddy/FreeWebsitedesignandPrompts) open curation showcase.
 
 - **Primary Persona:** Marie Drouvin (Independent Product Designer & AI-assisted Product Builder).
 - **Visual Aesthetic:** Botanical oil-painted frame, tactile warm paper sheet, signature `Portfolio’` humanist serif wordmark with integrated avatar popover, multi-view exploration, and slide-out case study drawers.
 - **Technology Stack:** Semantic HTML5, Modern Vanilla CSS (OKLCH color system, CSS Grid Masonry, Container Queries), Vanilla ES6 Modules, zero runtime dependencies.
 - **Asset Portability:** 100% self-contained local assets (`./assets/...`), zero CDN dependencies, fully localized French edition (`/fr/`).
-- **Repository Location:** `WebsitedesignandPrompts/mariedrouvin/`
+- **Repository Location:** `FreeWebsitedesignandPrompts/mariedrouvin/`
 - **Verification Status:** Puppeteer multi-viewport audit passed with **0 failed requests** across Desktop, Tablet, and Mobile.
 
 ---
@@ -174,4 +174,4 @@ statics=(
   "mariedrouvin:mariedrouvin"
 )
 ```
-When GitHub Actions triggers the Pages deployment workflow, the entire `mariedrouvin` directory is copied verbatim to `_site/mariedrouvin/`, with all relative links cleanly resolving at `https://knarayanareddy.github.io/WebsitedesignandPrompts/mariedrouvin/`.
+When GitHub Actions triggers the Pages deployment workflow, the entire `mariedrouvin` directory is copied verbatim to `_site/mariedrouvin/`, with all relative links cleanly resolving at `https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/mariedrouvin/`.
